@@ -1,4 +1,10 @@
-Welcome to the CloudBrick wiki!
+# Welcome to the CloudBrick project!
 
-JSON command reference
+## Hardware requirement
+TODO
+
+## First boot configuration
+TODO
+
+## JSON command reference
 * [CloudBrick 2out-pwm](JSON_reference_2out-pwm)
